@@ -3,19 +3,19 @@
 * [Home](https://github.com/gastonmartinp/Empaty/wiki/Home)
 * [Business](https://github.com/gastonmartinp/Empaty/wiki/Business) 
 * [Why Möbius?](https://github.com/gastonmartinp/Empaty/wiki/Why-M%C3%B6bius%3F)
-* Minimum Viable Product (MVP)
+* [Minimum Viable Product (MVP)]()
   - Market research
   - Point Of View 
   - User Persona
   - CANVAS
 
-* Glossary
-  - Inmortalizador
-  - Inmortalizado
-  - Identidad
-  - Persona
-  - Libro de vida
-  - Cinta de Mobius
+* [Glossary]()
+  - Immortalizer
+  - Immortalized
+  - Identity
+  - Person
+  - Book of life
+  - Mobius strip
 
 **Development**
 
