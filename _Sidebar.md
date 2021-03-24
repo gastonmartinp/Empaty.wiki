@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/gastonmartinp/Empaty/wiki/Home)
 * [Business](https://github.com/gastonmartinp/Empaty/wiki/Business) 
-* Why Möbius?
+* [Why Möbius?](https://github.com/gastonmartinp/Empaty/wiki/Why-M%C3%B6bius%3F)
 * Minimum Viable Product (MVP)
   - Market research
   - Point Of View 
