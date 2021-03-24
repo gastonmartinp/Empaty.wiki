@@ -1,5 +1,4 @@
 **Project Managment**
-
 * [Home](https://github.com/gastonmartinp/Empaty/wiki/Home)
 * [Business](https://github.com/gastonmartinp/Empaty/wiki/Business) 
 * [Why Möbius?](https://github.com/gastonmartinp/Empaty/wiki/Why-M%C3%B6bius%3F)
@@ -8,7 +7,6 @@
   - Point Of View 
   - User Persona
   - CANVAS
-
 * [Glossary]()
   - Immortalizer
   - Immortalized
@@ -18,14 +16,9 @@
   - Mobius strip
 
 **Development**
-
 * [Stack Tecnology]()
-
 **Contribution**
-
 * [Slack]()
 * [Telegram]()
-
 **Contact us**
-
 * Add data about Founders 
