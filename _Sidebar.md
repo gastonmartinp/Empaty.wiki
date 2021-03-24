@@ -3,7 +3,6 @@
 * [Home](https://github.com/gastonmartinp/Empaty/wiki/Home)
 * [Business](https://github.com/gastonmartinp/Empaty/wiki/Business) 
 * Why Möbius?
-  - Add a difference between social networks standards and mobius app.
 * Minimum Viable Product (MVP)
   - Market research
   - Point Of View 
