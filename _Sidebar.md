@@ -1,9 +1,7 @@
-
 **Project Managment**
 
 * [Home](https://github.com/gastonmartinp/Empaty/wiki/Home)
-* [Introduction](https://github.com/gastonmartinp/Empaty/wiki/Introduction) 
-  - Add the presentation (Docs)
+* [Business](https://github.com/gastonmartinp/Empaty/wiki/Business) 
 * Why Möbius?
   - Add a difference between social networks standards and mobius app.
 * MVP
