@@ -1,9 +1,24 @@
-![](https://drive.google.com/file/d/1xb-JDpspB1FLRdAtnOsLT1-alaeME61z/view?usp=sharing)
-
 **Project Managment**
 
 * [Home](https://github.com/gastonmartinp/Empaty/wiki/Home)
-* [Introduction](https://github.com/gastonmartinp/Empaty/wiki/Introduction)
+  - Add the problem and solution
+* [Introduction](https://github.com/gastonmartinp/Empaty/wiki/Introduction) 
+  - Add the presentation (Docs)
+* Why Möbius?
+  - Add a difference between social networks standards and mobius app.
+* MVP
+  - POV
+  - User Persona
+  - Investigation
+  - CANVAS
+
+* Glossary
+  - Inmortalizador
+  - Inmortalizado
+  - Identidad
+  - Persona
+  - Libro de vida
+  - Cinta de Mobius
 
 **Development**
 
@@ -13,3 +28,7 @@
 
 * [Slack]()
 * [Telegram]()
+
+**Contact us**
+
+* Add data about Founders 
