@@ -4,10 +4,10 @@
 * [Business](https://github.com/gastonmartinp/Empaty/wiki/Business) 
 * Why Möbius?
   - Add a difference between social networks standards and mobius app.
-* MVP
-  - POV
+* Minimum Viable Product (MVP)
+  - Market research
+  - Point Of View 
   - User Persona
-  - Investigation
   - CANVAS
 
 * Glossary
