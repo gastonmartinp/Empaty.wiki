@@ -1,7 +1,7 @@
+
 **Project Managment**
 
 * [Home](https://github.com/gastonmartinp/Empaty/wiki/Home)
-  - Add the problem and solution
 * [Introduction](https://github.com/gastonmartinp/Empaty/wiki/Introduction) 
   - Add the presentation (Docs)
 * Why Möbius?
