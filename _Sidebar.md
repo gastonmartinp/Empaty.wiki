@@ -6,7 +6,7 @@
   - Market research
   - Point Of View 
   - User Persona
-  - CANVAS
+* [CANVAS Business Model]()
 * [Glossary]()
   - Immortalizer
   - Immortalized
